@@ -76,11 +76,10 @@ export default function Home() {
         <div className="hub-reading">
           <p className="hub-eyebrow">Nadie emprende solo</p>
           <h2 id="why-title">El talento está repartido. <em>El ecosistema, no.</em></h2>
-          <p>Emprender no es solo abrir negocios; es una competencia para la vida. Ya sea que estés fundando tu propia empresa, proponiendo innovaciones dentro de tu empleo, o liderando una causa comunitaria, necesitas las mismas habilidades: resiliencia, disciplina y capacidad de adaptación.</p>
-          <p>Hay gente con una idea buenísima que no llega a probarla. A veces le falta una habilidad, tiempo o recursos; otras, alguien a quien preguntarle cómo empezar.</p>
-          <p>Contar con ejemplos, contactos y apoyo puede abrir posibilidades. Para empezar y sostener un proyecto también necesitas práctica, apoyo y un entorno que te ayude a avanzar.</p>
-          <p>Por eso existe uHüb: para ayudarte a construir ese entorno y convertir tus intenciones en acciones posibles.</p>
-          <p className="hub-why-close">No te enseñamos a hacer una empresa, te desarrollamos para que seas capaz de iniciar lo que sea.</p>
+          <p>Hay quien crece viendo a su familia empezar de nuevo, tiene a quién pedir consejo y sabe con quién probar una idea. Otra persona puede tener las mismas ganas y no contar con esos apoyos.</p>
+          <p>Para empezar y sostener un proyecto también necesitas práctica, apoyo y un entorno que te ayude a avanzar.</p>
+          <p>En uHüb te ayudamos a construir tu propio ecosistema. Con mentores y comunidad aprendes a tomar decisiones, probar ideas y sostener hábitos. Son competencias emprendedoras para toda la vida, en tu negocio, en tu trabajo o en tu comunidad.</p>
+          <p className="hub-why-close">Queremos que puedas construir tu futuro sin que las circunstancias en las que te tocó vivir determinen tus posibilidades.</p>
           <a className="hub-link" href="/nosotros">Cómo empezó esto <Arrow /></a>
         </div>
       </section>
@@ -128,9 +127,9 @@ export default function Home() {
           <div>
             <p className="hub-eyebrow">La red</p>
             <h2 id="network-title">Acompañar también se aprende.</h2>
-            <p>Algunas personas que fueron acompañadas hoy acompañan a otras. La red también reúne a emprendedores y especialistas que quieren compartir lo que han aprendido.</p>
-            <p>Si tienes un camino recorrido, puedes formarte para acompañar con el Modelo uHüb y aportar tu experiencia a los retos de otras personas.</p>
-            <a className="button button-primary" href="/mentores">Quiero ser mentor <Arrow /></a>
+            <p>En la Red de Mentores uHüb puedes acompañar un proceso como mentor base o aportar tu experiencia como especialista ante un reto concreto.</p>
+            <p>También puedes formarte antes de asumir una mentoría. Aprendes a escuchar, a hacer preguntas y a revisar con la persona qué pasó cuando llevó su idea a la práctica.</p>
+            <a className="button button-primary" href="/mentores">Conocer la Red de Mentores <Arrow /></a>
           </div>
           <NetworkStats showSessions />
         </div>

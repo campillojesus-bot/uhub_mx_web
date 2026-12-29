@@ -57,16 +57,16 @@ const chapters = [
   {
     date: "Hoy y el siguiente paso", id: "hoy", title: "La continuidad también necesita un lugar.",
     paragraphs: [
-      "Emprende Diario nació como una forma de continuar después de los programas. Hoy Ritmo reúne a egresados que buscan seguir trabajando con acompañamiento, retos y comunidad. Sus experiencias nos ayudan a entender qué necesitan para mantener esa práctica en su vida cotidiana.",
-      "Estamos preparando un primer piloto de la Red uHüb y colaboraciones para acercar el modelo a universidades y organizaciones. Formar a otras personas para acompañar es parte del siguiente paso: compartir lo aprendido y construir una capacidad que vaya más allá de una sola persona.",
+      "Emprende Diario nació de una pregunta: ¿qué pasa cuando termina el programa y todavía necesitas a alguien con quien revisar tus decisiones? Hoy, en la membresía, compartimos retos y revisamos avances en grupo. La plataforma nos ayuda a retomar lo que pasó entre una sesión y la siguiente.",
+      "También vimos algo que me importa mucho: personas que un día recibieron acompañamiento hoy acompañan a otras. En la Red de Mentores uHüb formamos a quienes dan continuidad al proceso y sumamos especialistas cuando un reto lo requiere.",
     ],
   },
 ];
 
 const lessons = [
   ["Descubrir · Fuego", "Querer emprender, sin saber todavía para qué o por dónde.", "Explorar los motivos, el contexto y una oportunidad que tenga sentido para esa persona."],
-  ["Aterrizar · Tierra", "Una idea que parece exigir más recursos de los disponibles.", "Acotar la propuesta, conversar con posibles clientes y diseñar una primera prueba alcanzable."],
-  ["Adaptar · Agua", "Acciones acordadas que se posponen al volver a la rutina.", "Entender qué las está frenando, ajustar los compromisos y construir hábitos con seguimiento."],
+  ["Aterrizar · Tierra", "Una idea que parece exigir más recursos de los disponibles.", "Probar en pequeño y desarrollar resiliencia al decidir qué volver a intentar cuando algo falla."],
+  ["Adaptar · Agua", "Acciones acordadas que se posponen al volver a la rutina.", "Organizar el tiempo, planificar una acción posible y revisar qué ayuda a sostener el hábito."],
   ["Crecer · Aire", "Un proyecto que avanza y trae responsabilidades nuevas.", "Desarrollar liderazgo, aprender a delegar y decidir cómo fortalecer lo que funciona."],
 ];
 
@@ -119,10 +119,16 @@ export default function AboutPage() {
                   </a>
                 )}
                 {chapter.id === "hoy" && (
-                  <figure className="history-photo-wide">
+                  <>
+                    <div className="route-actions">
+                      <Link className="text-link" href="/mentores">Conoce la Red de Mentores <Arrow /></Link>
+                      <Link className="text-link" href="/emprende-diario">Explora Emprende Diario <Arrow /></Link>
+                    </div>
+                    <figure className="history-photo-wide">
                     <img src="/images/pizarron-uhub-003.webp" alt="El nombre de uHüb escrito con gis de colores en un pizarrón." width="960" height="540" loading="lazy" />
                     <figcaption>Un detalle del espacio de uHüb.</figcaption>
-                  </figure>
+                    </figure>
+                  </>
                 )}
                 {chapter.id === "programas" && (
                   <figure className="history-photo-wide">
@@ -188,7 +194,7 @@ export default function AboutPage() {
             <aside>
               <p className="eyebrow">El resultado que buscamos</p>
               <h3>Que te lleves la capacidad de seguir emprendiendo.</h3>
-              <p>Tomar decisiones, probar, aprender, pedir apoyo y volver a empezar cuando haga falta. Capacidades que pueden acompañarte en un negocio, dentro de una organización o en tu siguiente proyecto.</p>
+              <p>Queremos que puedas construir tu futuro sin que tu punto de partida marque hasta dónde puedes llegar. Aprender a decidir, pedir apoyo y volver a intentar te sirve en cualquier proyecto.</p>
             </aside>
           </div>
         </section>

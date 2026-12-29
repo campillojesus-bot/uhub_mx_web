@@ -1,3 +1,4 @@
+import { Practica } from "../practica";
 import { pageMetadata, contactFor, InstitutionalNextStep } from "../institutional";
 import { Arrow, SiteFooter, SiteHeader } from "../components";
 const whatsappOrganizations = contactFor("Hola, represento una empresa y quiero solicitar una propuesta de uHüb para mi equipo.");
@@ -23,7 +24,7 @@ export default function OrganizationsPage() {
         <div>
           <p className="eyebrow">uHüb para empresas e instituciones</p>
           <h1>Las próximas mejoras pueden empezar en tu equipo.</h1>
-          <p>Ayudamos a las personas a detectar oportunidades, proponer soluciones y llevarlas a la práctica. Con talleres, capacitación y acompañamiento sobre los retos reales de tu organización.</p>
+          <p>Tu equipo desarrolla competencias emprendedoras al impulsar iniciativas desde dentro de la organización. En talleres y procesos de acompañamiento aprende a detectar oportunidades, probar soluciones y decidir con evidencia.</p>
           <div className="route-actions">
             <a className="button button-primary" href={whatsappOrganizations} target="_blank" rel="noreferrer">Solicitar una propuesta <Arrow external /></a>
             <a className="text-link" href="#talleres">Explorar talleres →</a>
@@ -43,7 +44,7 @@ export default function OrganizationsPage() {
           <a href="/organizaciones/camaras" id="nodos"><strong>Cámaras empresariales</strong><span>Un programa para que tus socios prueben mejoras en su negocio con empresarios mentores y un plan de continuidad.</span><span aria-hidden="true">→</span></a>
           <a href="/organizaciones/osc" id="autosostenibilidad"><strong>A.C. y organizaciones sociales</strong><span>Diseñar y validar una iniciativa que mejore su impacto o genere ingresos alineados con su misión.</span><span aria-hidden="true">→</span></a>
           <a href="/fundaciones"><strong>Fundaciones y convocatorias</strong><span>Acompañar a las personas que apoyas y reunir evidencia de sus acciones, aprendizajes y necesidades.</span><span aria-hidden="true">→</span></a>
-          <a href="/universidades"><strong>Universidades</strong><span>Formar docentes que acompañen capacidades emprendedoras para la vida y conecten a quienes quieren seguir.</span><span aria-hidden="true">→</span></a>
+          <a href="/universidades"><strong>Universidades</strong><span>Formar docentes para acompañar proyectos reales y reconocer las competencias que desarrollan sus estudiantes.</span><span aria-hidden="true">→</span></a>
         </div>
         <div className="service-offer-list">
           <article className="service-offer" id="talleres">
@@ -62,8 +63,18 @@ export default function OrganizationsPage() {
           </article>
 
         </div>
+        <Practica
+          id="iniciativa"
+          titulo="¿Por qué regresan los pedidos?"
+          contexto="Ventas recibe el pedido y almacén lo devuelve por falta de información. El reto es mejorar el traspaso entre áreas. Las personas que hacen el trabajo proponen y prueban el cambio."
+          pasos={[
+            ["Detectar el problema", "Ambas áreas revisan pedidos devueltos y distinguen qué dato falta, en qué momento se pierde y quién puede confirmarlo."],
+            ["Probar una mejora", "El equipo elige un tipo de pedido y ensaya una lista breve antes de enviarlo. Quien acompaña pregunta: «¿Cómo sabrán si la lista ayuda o solo añade trabajo?»."],
+            ["Decidir con evidencia", "El equipo compara cuántos pedidos regresan y cuánto tarda en procesarlos antes y después de la prueba. Decide qué ajustar, quién se hará cargo y cuándo revisarlo."],
+          ]}
+        />
         <div className="service-evidence">
-          <div><span className="service-evidence-label">Experiencia de acompañamiento</span><h3>Autosostenibilidad con organizaciones.</h3><p>Con FICOSEC hemos acompañado a organizaciones en el diseño y validación de iniciativas de generación de ingresos. Nuestra experiencia también incluye trabajo con organizaciones en Torreón.</p><p>Podemos conversar sobre el proceso y los aprendizajes relevantes para tu caso.</p></div>
+          <div><span className="service-evidence-label">Experiencia de acompañamiento</span><h3>Autosostenibilidad con organizaciones.</h3><p>En el programa con FICOSEC, uHüb A.C. acompañó a organizaciones en el diseño y validación de iniciativas de generación de ingresos. Nuestra experiencia también incluye trabajo con organizaciones en Torreón.</p><p>Podemos conversar sobre el proceso y los aprendizajes relevantes para tu caso.</p></div>
           <div><span className="service-evidence-label">Quién participa</span><h3>uHüb y Biné Educación.</h3><p>uHüb aporta la experiencia de acompañamiento emprendedor. En la línea de capacitación, Biné suma instructores y herramientas para desarrollar habilidades en los equipos.</p><a className="text-link" href="/nosotros">Conoce nuestra trayectoria <Arrow /></a></div>
         </div>
       </section>
@@ -71,7 +82,7 @@ export default function OrganizationsPage() {
         <div className="section-kicker">
           <p className="eyebrow">Experiencia documentada · Programa con FICOSEC</p>
           <h2>Del proyecto a una prueba real.</h2>
-          <p>Estos avances constan en el reporte de intraemprendimiento de uHüb. Cada organización siguió un proceso distinto.</p>
+          <p>Estos avances corresponden al acompañamiento de uHüb A.C. y constan en el reporte de intraemprendimiento. Cada organización siguió un proceso distinto.</p>
         </div>
         <div className="institutional-cases">
           <article>

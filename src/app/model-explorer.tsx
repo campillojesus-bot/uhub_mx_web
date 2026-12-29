@@ -5,8 +5,8 @@ import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { EditorialPhoto } from "./editorial-photos";
 
 const layers = [
-  { title: "La persona", subtitle: "Lo que crece en ti", items: ["Mentalidad", "Habilidades", "Disciplina", "Liderazgo"], text: "Mentalidad y propósito, habilidades, disciplina y liderazgo. No tienes que dominarlo todo antes de empezar." },
-  { title: "Tu ecosistema", subtitle: "Lo que construyes con uHüb", items: ["Comunidad", "Mentores", "Hábitos", "Método"], text: "Mentores para revisar decisiones, especialistas según el reto, comunidad para compartir y hábitos que caben en tu semana." },
+  { title: "La persona", subtitle: "Lo que crece en ti", items: ["Mentalidad", "Habilidades", "Disciplina", "Liderazgo"], text: "Desarrollas competencias emprendedoras para toda la vida: reconocer qué te mueve, probar, organizarte y colaborar. Puedes practicarlas en un negocio, un empleo o un proyecto de tu comunidad." },
+  { title: "Tu ecosistema", subtitle: "Lo que construyes con uHüb", items: ["Comunidad", "Mentores", "Hábitos", "Método"], text: "Construyes una red de mentores y referentes. Con tu comunidad compartes experiencias y contactos, aplicas lo que aprendes y formas hábitos que caben en tu semana." },
   { title: "Quienes necesitan que avances", subtitle: "Las instituciones", items: ["Empresas", "Universidades", "Cámaras", "A.C. y fundaciones"], text: "Trabajamos con instituciones para que lo aprendido se convierta en acciones y mejoras concretas." },
 ];
 
