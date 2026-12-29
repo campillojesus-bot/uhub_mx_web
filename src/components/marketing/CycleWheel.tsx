@@ -266,7 +266,7 @@ export function CycleWheel({ compact = false, selectedStage, onStageChange, pane
             title={`${stage.name} · ${stage.work}`}
             aria-label={includeElementInLabel ? `${stage.el} ${stage.name}` : `Explorar la etapa ${stage.name}`}
             ref={node => { refs.current[i] = node; }} onKeyDown={event => navigate(event, i)}
-            onClick={() => setActive(i)}><span>{stage.el}</span><strong>{stage.name}</strong></button>)}
+            onClick={() => setActive(i)}><span>{stage.el}</span>{" "}<strong>{stage.name}</strong></button>)}
         </div>}
       </div>
 
