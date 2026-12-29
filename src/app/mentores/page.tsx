@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { NetworkStats } from "@/components/marketing/NetworkStats";
 import { contacto, egresadas } from "@/data/uhub";
 import { Arrow, SiteFooter, SiteHeader } from "../components";
@@ -253,6 +254,7 @@ export default function MentoresPage() {
           <h2 id="registro-titulo">Emprender no es lo que haces. Es en quién te conviertes.</h2>
           <p>En el registro de Emprende Diario, cuéntanos cómo te gustaría participar. Si ya eres mentor, selecciona «Ya soy mentor/a de uHüb».</p>
           <Registro>Quiero ser mentor</Registro>
+          <p className={s.notice}>En el formulario das permiso para que te contactemos. Compartir tus datos entre uHüb Business y uHüb A.C. es opcional. <Link className={s.inline} href="/aviso-de-privacidad">Aviso de privacidad <Arrow /></Link></p>
           <p className={s.help}>¿Tienes dudas o ninguna opción de horas al mes refleja tu disponibilidad?</p>
           <a className={s.link} href={dudas}>Consultar por WhatsApp <Arrow external /></a>
         </section>
