@@ -1,3 +1,4 @@
+import { Practica } from "../practica";
 import { pageMetadata } from "../institutional";
 import { Suspense } from "react";
 import { membresia } from "@/data/uhub";
@@ -36,7 +37,7 @@ export default function EmprendeDiarioPage() {
         <div className="section-kicker">
           <p className="eyebrow">Lo que sostiene el ritmo</p>
           <h2>Un modelo de acompañamiento para tu semana.</h2>
-          <p>Aprendes, eliges una acción y revisas tu avance con otras personas.</p>
+          <p>La membresía reúne al grupo y al mentor para revisar retos y practicar juntos. La plataforma Emprende Diario te ayuda a registrar lo que haces entre sesiones y retomar la conversación donde la dejaste.</p>
         </div>
         <div className="feature-grid">
           <article>
@@ -68,7 +69,21 @@ export default function EmprendeDiarioPage() {
         <div className="section-kicker">
           <h3>Una comunidad para contrastar ideas y ampliar tus apoyos.</h3>
           <p>En las sesiones compartes lo que estás probando, escuchas cómo otras personas enfrentan sus retos y practicas pedir apoyo. Buscamos facilitar conexiones pertinentes según tu necesidad y la disponibilidad; tú das seguimiento a esas relaciones.</p>
-          <p>El acompañamiento de la membresía se organiza en las actividades del mes. La red de mentores de uHüb A.C. corresponde a sus programas; las consultas individuales con especialistas se acuerdan por separado cuando están disponibles.</p>
+          <p>El acompañamiento de la membresía se organiza en las actividades del mes. Cada programa de uHüb A.C. tiene su propio acompañamiento. Las consultas individuales con especialistas se acuerdan por separado cuando están disponibles.</p>
+        </div>
+        <Practica
+          id="plataforma"
+          titulo="Mando cotizaciones y nadie me contesta."
+          contexto="Antes de bajar el precio, decides averiguar qué pasa cuando alguien recibe tu propuesta. Así podrías trabajar ese reto en la membresía."
+          pasos={[
+            ["El reto", "En la plataforma anotas en qué te atoraste y compartes el reto para la próxima sesión."],
+            ["Una recomendación", "El mentor pregunta: «¿Qué dudas te plantearon antes de pedir la cotización?». El grupo te sugiere preguntar qué información faltó para decidir."],
+            ["Tu acción", "Eliges dos cotizaciones recientes. Anotas cuándo vas a contactar a esas personas y qué les vas a preguntar."],
+            ["El seguimiento", "Registras las respuestas, incluso si no hubo ninguna. Al volver al grupo, decides si conviene ajustar la propuesta o probar otra forma de dar seguimiento."],
+          ]}
+        />
+        <div className="route-actions">
+          <a className="text-link" href="/mentores">¿Quieres acompañar a otras personas? Conoce la Red de Mentores <Arrow /></a>
         </div>
       </section>
 

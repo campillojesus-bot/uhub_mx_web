@@ -456,3 +456,12 @@ Rodrigo autoriza aplicar las mejoras pertinentes de la comparación con Tech Ran
 - El flujo de solicitud ya explica pasos, WhatsApp editable, revisión y ausencia de cobro automático. Se conserva sin inventar tiempos de respuesta ni fechas de ingreso.
 - Plática-taller de entrada para empresas: propuesta en conversación con Rodrigo, todavía no se anuncia, agenda ni vende como producto disponible. La grabación se evaluará después de probar contenido y formato.
 - Mantener hero, fotos, métricas, precios, cuatro puertas, ciclo, formularios e integraciones. Cambio mediante rama y PR sobre el sitio publicado.
+
+## Propósito, competencias y aplicación del modelo (29 de diciembre de 2026)
+
+Estas precisiones actualizan las descripciones previas del modelo en el sitio:
+- La persona construye su futuro sin que sus circunstancias determinen sus posibilidades. Desarrolla competencias emprendedoras para toda la vida en su propio ecosistema, con mentores, práctica, hábitos y comunidad.
+- El modelo explica el acompañamiento; el ciclo permite volver a cualquier etapa; la ruta guiada propone actividades. En el ciclo, resiliencia corresponde a Tierra / Aterrizar y organización y planificación a Agua / Adaptar. Mantener las competencias compartidas en src/data/competencias.ts.
+- La membresía es una oferta de acompañamiento; la plataforma Emprende Diario facilita su continuidad. La Red de Mentores tiene un registro central distinto de la solicitud de ingreso a la membresía. No duplicar formularios ni prometer acceso individual a especialistas.
+- En universidades, empresas y organizaciones, mostrar cómo se practican competencias y se reúne evidencia. Identificar los ejemplos como tales, separar los casos de la A.C. y no presentar pilotos o conversaciones como clientes.
+- Al modificar el aviso, cotejarlo con el formulario real: permiso de contacto para la Red y autorización opcional independiente para compartir datos entre uHüb A.C. y uHüb Business con fines de invitación. Mantener la distinción entre responsables.

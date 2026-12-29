@@ -1,0 +1,92 @@
+.practica {
+  display: grid;
+  gap: 1.5rem;
+  margin-block: clamp(2rem, 4vw, 3.5rem) 0;
+  padding: clamp(1.125rem, 4vw, 3rem);
+  background: var(--surface-soft);
+  border-radius: var(--radius-lg);
+  scroll-margin-top: 7rem;
+}
+
+.practica h3 {
+  margin: .7rem 0 1rem;
+  font-size: clamp(1.35rem, 2.3vw, 1.9rem);
+  line-height: 1.2;
+  color: var(--text-strong);
+  text-wrap: balance;
+  hyphens: none;
+  overflow-wrap: normal;
+}
+
+.practica p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+.practica .etiqueta {
+  color: var(--text-brand);
+  font-size: .75rem;
+  letter-spacing: .12em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.pasos {
+  padding-inline: clamp(.875rem, 2vw, 1.5rem);
+  background: var(--surface-card);
+  border-radius: var(--radius-lg);
+}
+
+.pasos details {
+  scroll-margin-top: 7rem;
+}
+
+.pasos details + details {
+  border-top: 1px solid var(--uh-gray-200);
+}
+
+.pasos summary {
+  display: grid;
+  grid-template-columns: 1.5rem 1fr 1rem;
+  align-items: center;
+  gap: .5rem;
+  padding-block: 1.125rem;
+  font-weight: 700;
+  color: var(--text-strong);
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pasos summary::-webkit-details-marker { display: none; }
+.pasos summary span, .pasos summary:hover, .pasos details[open] summary {
+  color: var(--text-brand);
+}
+
+.pasos summary:focus-visible {
+  outline: 2px solid var(--text-brand);
+  outline-offset: 2px;
+  border-radius: .25rem;
+}
+
+.signo { display: grid; }
+.signo::before, .signo::after {
+  content: "";
+  grid-area: 1 / 1;
+  height: 2px;
+  background: currentColor;
+}
+.signo::after { transform: rotate(90deg); }
+.pasos details[open] .signo::after { display: none; }
+.pasos details p { padding-bottom: 1.25rem; }
+
+@media (min-width: 48rem) {
+  .practica {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: clamp(1.5rem, 4vw, 4rem);
+  }
+  .pasos details p { padding-inline: 2rem 1.5rem; }
+}

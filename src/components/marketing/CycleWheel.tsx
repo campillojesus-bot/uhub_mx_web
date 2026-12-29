@@ -1,5 +1,6 @@
 "use client";
 
+import { competencias } from "@/data/competencias";
 import { useRef, useState, type KeyboardEvent } from "react";
 
 /**
@@ -14,7 +15,7 @@ const stages = [
   {
     name: "Descubrir",
     el: "Fuego",
-    work: "Mentalidad y propósito",
+    work: competencias.fuego,
     desc: "Encuentras el porqué que sostiene todo lo demás. Sin propósito claro, el negocio no aguanta.",
     icon: (
       <path
@@ -29,7 +30,7 @@ const stages = [
   {
     name: "Aterrizar",
     el: "Tierra",
-    work: "Habilidades y modelo de negocio",
+    work: competencias.tierra,
     desc: "Conviertes la idea en un modelo que funciona. Aprendes lo que hay que aprender, sin adornos.",
     icon: (
       <path
@@ -44,7 +45,7 @@ const stages = [
   {
     name: "Adaptar",
     el: "Agua",
-    work: "Disciplina y hábitos",
+    work: competencias.agua,
     desc: "Sostienes el movimiento cuando la motivación baja. Emprender no es un evento: es un hábito.",
     icon: (
       <path
@@ -59,7 +60,7 @@ const stages = [
   {
     name: "Crecer",
     el: "Aire",
-    work: "Liderazgo y crecimiento",
+    work: competencias.aire,
     desc: "Escalas lo que ya funciona y empiezas a guiar a otros. Creces sin perder el propósito.",
     icon: (
       <path

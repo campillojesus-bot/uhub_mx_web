@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import { competencias } from "@/data/competencias";
 import { CycleWheel } from "@/components/marketing/CycleWheel";
 import { journeyHref, stageKeys } from "@/lib/journey-context";
 
 const contexts = ["Mi proyecto o mi trabajo", "Una empresa o cámara", "Una universidad", "Una A.C. o fundación"];
 const stages = [
   {
-    name: "Descubrir", element: "Fuego", capacity: "Mentalidad y propósito",
+    name: "Descubrir", element: "Fuego", capacity: competencias.fuego,
     practice: "Revisas qué quieres mover, por qué te importa y con qué recursos cuentas. El acompañamiento te ayuda a elegir un punto de partida.",
     examples: [
       "Antes de iniciar o retomar, pones en palabras una necesidad que quieres atender y conversas con alguien que la vive.",
@@ -17,27 +18,27 @@ const stages = [
     ]
   },
   {
-    name: "Aterrizar", element: "Tierra", capacity: "Habilidades y herramientas",
-    practice: "Conviertes una idea en una prueba pequeña. Acuerdas qué hacer, qué habilidad necesitas y qué observarás al intentarlo.",
+    name: "Aterrizar", element: "Tierra", capacity: competencias.tierra,
+    practice: "Eliges una habilidad que necesitas y la practicas en una prueba pequeña. Si el intento falla, revisas lo aprendido y decides qué probar de nuevo.",
     examples: [
       "Preparas una versión sencilla de tu propuesta y la pruebas con una persona antes de invertir más tiempo o dinero.",
-      "El equipo ensaya una mejora con un grupo pequeño de clientes o colegas y registra lo que ocurre.",
+      "El equipo prueba una mejora con sus colegas. Si les complica la tarea, escucha sus motivos y ensaya otra versión.",
       "El docente acompaña una entrevista o un prototipo; el estudiante documenta qué aprendió al ponerlo a prueba.",
       "La organización prueba una actividad o un servicio a pequeña escala y registra sus costos y la respuesta de las personas."
     ]
   },
   {
-    name: "Adaptar", element: "Agua", capacity: "Acción, disciplina y hábitos",
-    practice: "Llevas lo acordado a tu semana, registras lo que pasó y lo revisas con acompañamiento. Ajustas la acción, los apoyos o tu forma de organizarte.",
+    name: "Adaptar", element: "Agua", capacity: competencias.agua,
+    practice: "Planificas cuándo vas a actuar y qué apoyo necesitas. Revisas lo que sí ocurrió y ajustas tu rutina para sostener el hábito.",
     examples: [
       "Si tu trabajo te deja poco tiempo, reduces el paso a algo viable y lo registras en Emprende Diario para revisarlo después.",
       "El equipo revisa qué ocurrió en el piloto y ajusta responsabilidades o tiempos antes del siguiente intento.",
-      "El grupo compara su primera prueba con lo que esperaba y decide qué cambiar en el siguiente intento.",
+      "El equipo de estudiantes acuerda responsables y fechas. Al revisar la bitácora, ajusta su plan para la siguiente prueba.",
       "Con la carpeta de accionables o la herramienta acordada, el equipo revisa avances y obstáculos para ajustar su iniciativa."
     ]
   },
   {
-    name: "Crecer", element: "Aire", capacity: "Liderazgo y colaboración",
+    name: "Crecer", element: "Aire", capacity: competencias.aire,
     practice: "Reconoces qué funciona y qué necesitas para sostenerlo. Trabajas cómo colaborar, delegar y ampliar tu red de apoyo.",
     examples: [
       "Preparas una conversación con un posible colaborador: qué necesitas, qué puedes aportar y cuál sería el siguiente paso.",
@@ -54,7 +55,7 @@ export function HomeCycle() {
   return <div className="home-cycle-explorer" id="ciclo">
     <div className="home-cycle-wheel">
       <p className="hub-eyebrow">Elige una etapa. Puedes volver a cualquiera.</p>
-      <CycleWheel compact selectedStage={stage} onStageChange={setStage} />
+      <CycleWheel compact includeElementInLabel selectedStage={stage} onStageChange={setStage} />
       <p className="home-cycle-caption">El ciclo reúne las etapas. La ruta guiada propone actividades para trabajarlas. <strong>Volver no es retroceder.</strong></p>
     </div>
     <div className="home-cycle-reading">
