@@ -10,7 +10,7 @@ import s from "./mentores.module.css";
 
 export const metadata = pageMetadata(
   "Red de Mentores | Formación y registro",
-  "Comparte tu experiencia o aprende a acompañar en la Red de Mentores uHüb (uHub). Conoce las formas de participar y la formación de enero de 2027.",
+  "Comparte tu experiencia o aprende a acompañar en la Red de Mentores uHüb (uHub). Conoce las formas de participar. Próxima formación: regístrate y te avisamos la fecha.",
   "/mentores",
 );
 
@@ -44,7 +44,7 @@ const caminos = [
     icono: <><path d="M12 6C9 4 6 4 2 4v14c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v14" /></>,
     texto: "Quizá ya te buscan para pedirte consejo y quieres aprender a escuchar antes de proponer una solución. Puedes practicar cómo hacer preguntas, facilitar conversaciones y ejercer tu liderazgo.",
     perfil: "Puedes expresar tu interés en la formación aunque todavía no quieras asumir una mentoría.",
-    requisito: "Próxima formación: enero de 2027.",
+    requisito: "Próxima formación: regístrate y te avisamos la fecha",
     accion: "Conocer la formación",
     formacion: true,
   },
@@ -98,7 +98,7 @@ export default function MentoresPage() {
                 <Registro light>Quiero ser mentor</Registro>
                 <a className={s.link} href="#formacion">Quiero aprender a acompañar <Arrow /></a>
               </div>
-              <p className={s.date}>Próxima formación de mentores · Enero 2027</p>
+              <p className={s.date}>Próxima formación: regístrate y te avisamos la fecha</p>
               <p className={s.current}>¿Ya acompañas en la Red? En el registro marca «Ya soy mentor/a de uHüb».</p>
             </div>
           </div>
@@ -212,7 +212,7 @@ export default function MentoresPage() {
         <section id="formacion" className={s.training} aria-labelledby="enero" tabIndex={-1}>
           <div className={s.wrap + " " + s.split}>
             <div className={s.copy}>
-              <p className={s.label}>Próxima convocatoria · Enero 2027</p>
+              <p className={s.label}>Próxima formación: regístrate y te avisamos la fecha</p>
               <h2 id="enero">Formación de mentores</h2>
               <p>El Módulo A y el Módulo B forman parte de la preparación del mentor base. Aprendes a acompañar y a aplicar el Modelo uHüb para dar seguimiento a un proceso. Para participar como especialista, la preparación es una inducción a nuestra manera de acompañar.</p>
             </div>
