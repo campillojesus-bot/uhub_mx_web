@@ -36,7 +36,7 @@ export function MentorCycle() {
   return (
     <div className={s.cycle}>
       <div>
-        <CycleWheel compact panelPrefix="red" selectedStage={active} onStageChange={setActive} />
+        <CycleWheel compact includeElementInLabel panelPrefix="red" selectedStage={active} onStageChange={setActive} />
       </div>
       {etapas.map((etapa, index) => (
         <div role="tabpanel" key={etapa.titulo} id={`red-panel-${index}`}

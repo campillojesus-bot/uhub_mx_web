@@ -94,11 +94,12 @@ const iconCircle = [
   { cx: 106, cy: 220 },
 ];
 
-export function CycleWheel({ compact = false, selectedStage, onStageChange, panelPrefix = "home-cycle" }: {
+export function CycleWheel({ compact = false, selectedStage, onStageChange, panelPrefix = "home-cycle", includeElementInLabel = false }: {
   compact?: boolean;
   selectedStage?: number;
   onStageChange?: (stage: number) => void;
   panelPrefix?: string;
+  includeElementInLabel?: boolean;
 }) {
   const [localStage, setLocalStage] = useState(0);
   const active = selectedStage ?? localStage;
@@ -262,7 +263,8 @@ export function CycleWheel({ compact = false, selectedStage, onStageChange, pane
             className={`cycle-mini-control cycle-mini-control-${i}`}
             id={`${panelPrefix}-tab-${i}`} aria-controls={`${panelPrefix}-panel-${i}`}
             aria-selected={i === active} tabIndex={i === active ? 0 : -1}
-            title={`${stage.name} · ${stage.work}`} aria-label={`Explorar la etapa ${stage.name}`}
+            title={`${stage.name} · ${stage.work}`}
+            aria-label={includeElementInLabel ? `${stage.el} ${stage.name}` : `Explorar la etapa ${stage.name}`}
             ref={node => { refs.current[i] = node; }} onKeyDown={event => navigate(event, i)}
             onClick={() => setActive(i)}><span>{stage.el}</span><strong>{stage.name}</strong></button>)}
         </div>}

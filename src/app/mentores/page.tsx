@@ -98,11 +98,12 @@ export default function MentoresPage() {
                 <a className={s.link} href="#formacion">Quiero aprender a acompañar <Arrow /></a>
               </div>
               <p className={s.date}>Próxima formación de mentores · Enero 2027</p>
+              <p className={s.current}>¿Ya acompañas en la Red? En el registro marca «Ya soy mentor/a de uHüb».</p>
             </div>
           </div>
           <Image className={s.cover} src="/images/mentoria-uno-a-uno-004.webp"
             alt="Dos personas conversan en uHüb con una libreta y una computadora sobre la mesa."
-            width={1200} height={675} sizes="(min-width: 900px) 52vw, 100vw" priority />
+            width={1200} height={675} unoptimized priority />
         </section>
 
         <section className={s.wrap + " " + s.split} aria-labelledby="por-que">
@@ -138,7 +139,7 @@ export default function MentoresPage() {
                 </article>
               ))}
             </div>
-            <p className={s.hint}>En el registro, incluye en <strong>«Tu trayectoria»</strong> cómo te gustaría participar. Si ya acompañas en la Red, elige <strong>«Ya soy mentor/a de uHüb»</strong>.</p>
+            <p className={s.hint}>En el registro, incluye en <strong>«Tu trayectoria»</strong> cómo te gustaría participar. Por ejemplo: «Quisiera apoyar como especialista en ventas».</p>
 
             <aside id="invitado" className={s.guest} aria-labelledby="puntual">
               <h3 id="puntual">¿Prefieres participar como invitado?</h3>
@@ -212,7 +213,7 @@ export default function MentoresPage() {
             <div className={s.copy}>
               <p className={s.label}>Próxima convocatoria · Enero 2027</p>
               <h2 id="enero">Formación de mentores</h2>
-              <p>El Módulo A y el Módulo B forman parte de la preparación del mentor base en el Modelo uHüb. Para participar como especialista, la preparación es una inducción a nuestra manera de acompañar.</p>
+              <p>El Módulo A y el Módulo B forman parte de la preparación del mentor base. Aprendes a acompañar y a aplicar el Modelo uHüb para dar seguimiento a un proceso. Para participar como especialista, la preparación es una inducción a nuestra manera de acompañar.</p>
             </div>
             <div className={s.copy}>
               <h3>¿Por ahora solo quieres aprender?</h3>
