@@ -10,11 +10,10 @@ import s from "./mentores.module.css";
 
 export const metadata = pageMetadata(
   "Red de Mentores | Formación y registro",
-  "Comparte tu experiencia o aprende a acompañar en la Red de Mentores uHüb (uHub). Conoce las formas de participar y la formación de enero de 2027.",
+  "Comparte tu experiencia o aprende a acompañar en la Red de Mentores uHüb (uHub). Conoce las formas de participar. Próxima formación: regístrate y te avisamos la fecha.",
   "/mentores",
 );
 
-// El formulario solo interpreta «origen». No enviar perfiles ni datos por URL.
 const registro = "https://emprende-diario.vercel.app/mentores/unirme?origen=uhub_mx";
 const dudas = contacto.whatsapp + "?text=" + encodeURIComponent("Hola, tengo una duda sobre la Red de Mentores uHüb.");
 const historia = egresadas.find(persona => persona.id === "cynthia-pinon" && persona.autorizada);
@@ -28,6 +27,7 @@ const caminos = [
     perfil: "Buscamos escucha activa, empatía, organización y disposición para aprender a acompañar un proceso.",
     requisito: "Requiere formación en el Modelo uHüb.",
     accion: "Quiero ser mentor base",
+    href: registro + "&interes=base",
   },
   {
     titulo: "Mentor especializado",
@@ -37,6 +37,7 @@ const caminos = [
     perfil: "Puedes aportar en ventas, finanzas, costos, marketing, tecnología, operaciones, temas legales, liderazgo, innovación o desarrollo de productos, según tu experiencia y disponibilidad.",
     requisito: "Requiere una inducción a nuestra forma de acompañar y a sus principios.",
     accion: "Quiero aportar mi especialidad",
+    href: registro + "&interes=especializado",
   },
   {
     titulo: "Quiero aprender a ser mentor",
@@ -44,9 +45,9 @@ const caminos = [
     icono: <><path d="M12 6C9 4 6 4 2 4v14c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v14" /></>,
     texto: "Quizá ya te buscan para pedirte consejo y quieres aprender a escuchar antes de proponer una solución. Puedes practicar cómo hacer preguntas, facilitar conversaciones y ejercer tu liderazgo.",
     perfil: "Puedes expresar tu interés en la formación aunque todavía no quieras asumir una mentoría.",
-    requisito: "Próxima formación: enero de 2027.",
+    requisito: "Próxima formación: regístrate y te avisamos la fecha",
     accion: "Conocer la formación",
-    formacion: true,
+    href: "#formacion",
   },
 ];
 
@@ -77,8 +78,8 @@ const preguntas = [
   ["¿Puedo participar en Business y en la A.C.?", "Puedes expresar interés en ambos espacios. uHüb Business y uHüb A.C. tienen programas y condiciones distintos. La participación se acuerda por separado en cada caso."],
 ];
 
-function Registro({ children, light = false }: { children: string; light?: boolean }) {
-  return <a className={`button ${light ? "button-light" : "button-primary"} ${s.cta}`} href={registro}>
+function Registro({ children, light = false, href = registro }: { children: string; light?: boolean; href?: string }) {
+  return <a className={`button ${light ? "button-light" : "button-primary"} ${s.cta}`} href={href}>
     {children} <Arrow external />
   </a>;
 }
@@ -98,7 +99,7 @@ export default function MentoresPage() {
                 <Registro light>Quiero ser mentor</Registro>
                 <a className={s.link} href="#formacion">Quiero aprender a acompañar <Arrow /></a>
               </div>
-              <p className={s.date}>Próxima formación de mentores · Enero 2027</p>
+              <p className={s.date}>Próxima formación: regístrate y te avisamos la fecha</p>
               <p className={s.current}>¿Ya acompañas en la Red? En el registro marca «Ya soy mentor/a de uHüb».</p>
             </div>
           </div>
@@ -134,20 +135,18 @@ export default function MentoresPage() {
                   <p>{camino.texto}</p>
                   <p>{camino.perfil}</p>
                   <strong>{camino.requisito}</strong>
-                  <a className={s.link} href={camino.formacion ? "#formacion" : registro}>
-                    {camino.accion} <Arrow external={!camino.formacion} />
+                  <a className={s.link} href={camino.href}>
+                    {camino.accion} <Arrow external={camino.href !== "#formacion"} />
                   </a>
                 </article>
               ))}
             </div>
-            <p className={s.hint}>En el registro, incluye en <strong>«Tu trayectoria»</strong> cómo te gustaría participar. Por ejemplo: «Quisiera apoyar como especialista en ventas».</p>
 
             <aside id="invitado" className={s.guest} aria-labelledby="puntual">
               <h3 id="puntual">¿Prefieres participar como invitado?</h3>
               <div>
                 <p>Si eres especialista, empresario, profesionista o referente en tu comunidad, puedes compartir una experiencia en una MentorClass, un taller o una conversación puntual. Ser invitado no te convierte automáticamente en mentor de uHüb.</p>
-                <p>Escribe en «Tu trayectoria» qué tema propones y que te interesa una sola actividad. Si no puedes indicar horas al mes, <a className={s.inline} href={dudas}>consúltanos por WhatsApp</a>.</p>
-                <a className={s.link} href={registro}>Proponer una participación <Arrow external /></a>
+                <a className={s.link} href={registro + "&interes=invitado"}>Proponer una participación <Arrow external /></a>
               </div>
             </aside>
           </div>
@@ -212,15 +211,14 @@ export default function MentoresPage() {
         <section id="formacion" className={s.training} aria-labelledby="enero" tabIndex={-1}>
           <div className={s.wrap + " " + s.split}>
             <div className={s.copy}>
-              <p className={s.label}>Próxima convocatoria · Enero 2027</p>
+              <p className={s.label}>Próxima formación: regístrate y te avisamos la fecha</p>
               <h2 id="enero">Formación de mentores</h2>
               <p>El Módulo A y el Módulo B forman parte de la preparación del mentor base. Aprendes a acompañar y a aplicar el Modelo uHüb para dar seguimiento a un proceso. Para participar como especialista, la preparación es una inducción a nuestra manera de acompañar.</p>
             </div>
             <div className={s.copy}>
               <h3>¿Por ahora solo quieres aprender?</h3>
-              <p>Puedes expresar tu interés desde hoy, sin asumir una mentoría. En «Tu trayectoria» escribe que solo buscas formación y marca «Sí» en «¿Te interesa formarte en el Modelo uHüb?».</p>
-              <Registro light>Me interesa la formación</Registro>
-              <p className={s.small}>¿Todavía no puedes indicar horas al mes? <a className={s.inline} href={dudas}>Consulta por WhatsApp</a>.</p>
+              <p>Puedes expresar tu interés desde hoy, sin asumir una mentoría.</p>
+              <Registro light href={registro + "&interes=formacion"}>Me interesa la formación</Registro>
             </div>
           </div>
         </section>
@@ -255,7 +253,7 @@ export default function MentoresPage() {
           <p>En el registro de Emprende Diario, cuéntanos cómo te gustaría participar. Si ya eres mentor, selecciona «Ya soy mentor/a de uHüb».</p>
           <Registro>Quiero ser mentor</Registro>
           <p className={s.notice}>En el formulario das permiso para que te contactemos. Compartir tus datos entre uHüb Business y uHüb A.C. es opcional. <Link className={s.inline} href="/aviso-de-privacidad">Aviso de privacidad <Arrow /></Link></p>
-          <p className={s.help}>¿Tienes dudas o ninguna opción de horas al mes refleja tu disponibilidad?</p>
+          <p className={s.help}>¿Tienes dudas?</p>
           <a className={s.link} href={dudas}>Consultar por WhatsApp <Arrow external /></a>
         </section>
       </main>
