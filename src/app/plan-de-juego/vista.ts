@@ -38,28 +38,40 @@ export const html = `<!doctype html>
 </div>
 <figure class="portrait"><img src="/pdj27/rodrigo.webp" width="800" height="800" alt="Rodrigo Campillo en uHüb" fetchpriority="high"><figcaption><strong>Rodrigo Campillo</strong><span>Fundador de uHüb y mentor</span></figcaption></figure>
 </div>
+<section class="wrap january" aria-labelledby="eneros">
+  <h2 id="eneros">¿Cuántos eneros llevas queriendo empezar?</h2>
+  <div>
+    <p>Quizá tienes una idea que llevas meses posponiendo. Un proyecto que empezaste y dejaste a medias. O algo que quieres impulsar dentro de tu trabajo.</p>
+    <p>Sabes lo que quieres hacer. <strong>Lo difícil es sostenerlo</strong> cuando la vida vuelve a llenarse de pendientes.</p>
+  </div>
+</section>
 <section class="band" aria-labelledby="beneficios">
   <div class="wrap takeaways">
     <div class="promise">
       <div class="eyebrow">¿Qué te vas a llevar?</div>
       <h2 id="beneficios">De “este año sí” <span>a “ya empecé”.</span></h2>
-      <p>El 13 de enero traes una idea. El 20 volvemos a vernos para revisar qué probaste, qué se atoró y cómo seguir.</p>
+      <p>En una semana podrás decir qué probaste, qué aprendiste y cuál será tu siguiente paso.</p>
     </div>
     <ul class="gains" role="list">
       <li>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="23" rx="4"/><path d="M10 3v6m12-6v6M4 13h24M11 21l3 3 7-7"/></svg>
-        <div><h3>Un primer paso con fecha</h3>
-        <p>Elige algo que puedas hacer esta semana, como hablar con un posible cliente o proponer una mejora en tu trabajo.</p></div>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="m22 10-4 8-8 4 4-8 8-4Zm-8 4 4 4"/></svg>
+        <div><h3>Claridad</h3>
+        <p>Descubrirás por qué te importa este proyecto, más allá de la motivación de enero.</p></div>
       </li>
       <li>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20H7l-4 4V8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v2M8 10h9m-9 4h4"/><path d="M16 14h10a3 3 0 0 1 3 3v12l-5-4h-8a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3Zm2 5.5h6"/></svg>
-        <div><h3>Una forma de pedir apoyo</h3>
-        <p>Identifica a quién acudir y prepara una pregunta concreta para destrabar tu proyecto.</p></div>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="23" rx="4"/><path d="M10 3v6m12-6v6M4 13h24M11 21l3 3 7-7"/></svg>
+        <div><h3>Dirección</h3>
+        <p>Elegirás tu primer paso y le pondrás fecha: hablar con un posible cliente, por ejemplo, o proponer una mejora en tu trabajo.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11.5"/><path d="M13 2.5h6M16 3v3m8 3 2.5-2.5M16 11v7l5 3"/></svg>
-        <div><h3>Un hábito de 10 minutos</h3>
-        <p>Prueba una acción que puedas repetir incluso cuando se te pasen las ganas de enero.</p></div>
+        <div><h3>Constancia</h3>
+        <p>Probarás un hábito de diez minutos que puedas repetir incluso en una semana complicada.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20H7l-4 4V8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v2M8 10h9m-9 4h4"/><path d="M16 14h10a3 3 0 0 1 3 3v12l-5-4h-8a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3Zm2 5.5h6"/></svg>
+        <div><h3>Apoyo</h3>
+        <p>Identificarás con quién puedes contar y cómo pedirle la ayuda que necesitas.</p></div>
       </li>
     </ul>
     <div class="next-step">
@@ -68,6 +80,55 @@ export const html = `<!doctype html>
     </div>
   </div>
 </section>
+<section class="wrap week" aria-labelledby="semana-taller">
+  <h2 id="semana-taller">Lo que pasa después del taller también importa.</h2>
+  <ol class="stops" role="list">
+    <li>
+      <h3>13 de enero</h3>
+      <span>Zoom · 60 minutos</span>
+      <p>Traes tu proyecto. Juntos construimos tu plan y eliges por dónde empezar.</p>
+    </li>
+    <li>
+      <h3>15 y 18 de enero</h3>
+      <span>WhatsApp · 10 minutos cada día</span>
+      <p>Te acompañamos a ponerlo en práctica. El 15 pides apoyo a alguien y el 18 pruebas tu hábito.</p>
+    </li>
+    <li>
+      <h3>20 de enero</h3>
+      <span>Zoom · 30 minutos</span>
+      <p>Volvemos a vernos para revisar qué funcionó, qué se atoró y qué necesitas ajustar para seguir.</p>
+    </li>
+  </ol>
+</section>
+<div class="closing">
+  <div class="wrap answers">
+    <aside class="guide" aria-label="Quién te acompaña">
+      <div class="eyebrow">Quién te acompaña</div>
+      <p>Soy <strong>Rodrigo Campillo</strong>, fundador de uHüb. Desde 2015 he acompañado a personas que quieren iniciar, retomar o transformar sus proyectos.</p>
+      <p>He aprendido que muchas veces lo que nos falta no es otra idea, sino una forma de seguir adelante cuando se acaban las ganas.</p>
+      <strong class="motto">Nos vemos el 13.</strong>
+    </aside>
+    <section class="questions" aria-labelledby="preguntas">
+      <h2 id="preguntas">Preguntas frecuentes</h2>
+      <details><summary>¿Necesito tener un negocio?</summary>
+        <p>No. Basta con traer una idea o un proyecto que quieras empezar o retomar.</p>
+      </details>
+      <details><summary>¿Y si ya lo intenté y no funcionó?</summary>
+        <p>Puedes traer ese mismo proyecto. Revisaremos dónde te atoraste para elegir un paso distinto que puedas probar esta semana.</p>
+      </details>
+      <details><summary>¿Puedo participar si tengo un empleo?</summary>
+        <p>Sí. Puedes trabajar en algo propio o en una iniciativa dentro de tu trabajo, como mejorar la forma en que tu equipo atiende a los clientes.</p>
+      </details>
+      <details><summary>¿Cuánto tiempo necesito dedicar?</summary>
+        <p>Una hora y 50 minutos en total, del 13 al 20 de enero. Las dos sesiones por Zoom empiezan a las 7 pm en Chihuahua capital y a las 6 pm en Ciudad Juárez. Las dos actividades de diez minutos también te llegan por correo.</p>
+      </details>
+      <details><summary>¿Es realmente gratis? ¿Tengo que contratar algo después?</summary>
+        <p>Sí, participar es gratis. Te presentaremos Ritmo, la membresía de Emprende Diario, pero no tienes que contratarla ni comprar nada.</p>
+      </details>
+      <a href="#registro" class="btn">Apartar mi lugar gratis</a>
+    </section>
+  </div>
+</div>
 </section>
 <section id="registro" class="screen wrap narrow" hidden>
 <div class="eyebrow">Plan de Juego 2027 · Gratis</div><h2>Aparta tu lugar</h2>

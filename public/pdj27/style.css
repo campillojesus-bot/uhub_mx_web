@@ -1033,6 +1033,183 @@ details.notes ol {
   }
 }
 
+.january,
+.week,
+.answers {
+  padding-block: clamp(36px, 4.5vw, 66px);
+}
+.january,
+.answers {
+  display: grid;
+  gap: 24px;
+}
+.january {
+  border-top: 1px solid var(--line);
+  align-items: center;
+}
+.january h2,
+.week h2,
+.questions h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  line-height: 1.1;
+}
+.january h2 {
+  color: var(--deep);
+}
+.january p,
+.answers p,
+.stops p {
+  color: var(--text);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.january p,
+.guide p {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+}
+.january p + p,
+.guide p {
+  margin-top: 14px;
+}
+.january strong,
+.guide strong {
+  color: var(--ink);
+}
+.week h2 {
+  max-width: 26ch;
+}
+.stops {
+  display: grid;
+  list-style: none;
+  padding: 0;
+  margin: clamp(28px, 3vw, 44px) 0 0;
+}
+.stops li {
+  position: relative;
+  padding: 0 0 24px 28px;
+}
+.stops li:last-child {
+  padding-bottom: 0;
+}
+.stops li::before,
+.stops li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+}
+.stops li::before {
+  background: var(--red);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px var(--rose);
+  top: 6px;
+  left: 0;
+}
+.stops li:not(:last-child)::after {
+  border-left: 2px dashed #e6b8bd;
+  left: 5px;
+  top: 28px;
+  bottom: 4px;
+}
+.stops h3 {
+  font-size: 1.4rem;
+  letter-spacing: -.025em;
+}
+.stops span {
+  display: block;
+  margin: 6px 0 10px;
+  font-size: .94rem;
+  font-weight: 800;
+  color: var(--deep);
+}
+.closing {
+  background: var(--gray);
+}
+.guide .motto {
+  display: block;
+  color: var(--deep);
+  font: 600 clamp(2rem, 3vw, 2.5rem)/1.15 Caveat, cursive;
+  transform: rotate(-2deg);
+  transform-origin: left center;
+  margin-top: 22px;
+}
+.questions h2 {
+  font-size: clamp(1.8rem, 2.5vw, 2.2rem);
+  margin-bottom: 20px;
+}
+.questions details {
+  border-top: 1px solid #dad8dd;
+}
+.questions details:last-of-type {
+  border-bottom: 1px solid #dad8dd;
+}
+.questions summary {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  cursor: pointer;
+  font-weight: 800;
+  line-height: 1.35;
+  list-style: none;
+}
+.questions summary::-webkit-details-marker {
+  display: none;
+}
+.questions summary::after {
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--red);
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 2px 100% no-repeat;
+}
+.questions details[open] summary::after {
+  background-size: 100% 2px, 0 0;
+}
+.questions details[open] summary,
+.questions summary:hover {
+  color: var(--deep);
+}
+.questions p {
+  padding: 0 24px 18px 0;
+}
+.questions .btn {
+  margin-top: 28px;
+}
+@media (min-width: 780px) {
+  .january,
+  .answers {
+    grid-template-columns: .88fr 1.12fr;
+    gap: 7%;
+  }
+  .stops {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .stops li {
+    padding: 34px 0 0;
+  }
+  .stops li:not(:last-child)::after {
+    border-left: 0;
+    border-top: 2px dashed #e6b8bd;
+    top: 11px;
+    left: 22px;
+    right: -30px;
+    bottom: auto;
+  }
+  .guide {
+    max-width: 40ch;
+    padding-top: 8px;
+  }
+  .questions .btn {
+    width: fit-content;
+    padding-inline: 30px;
+  }
+}
 .takeaways {
   display: grid;
   gap: 26px;
