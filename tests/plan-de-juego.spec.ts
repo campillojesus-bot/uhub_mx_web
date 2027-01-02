@@ -57,6 +57,8 @@ test("Rechaza altas ambiguas, datos ajenos y el formulario del boletín", async 
     { datos: false },
     { lunes: "no" },
     { whatsapp: "678" },
+    { whatsapp: "+52614123456" },
+    { whatsapp: "+5261412345678" },
     { porque: "privado" },
     { web: "bot" },
   ])

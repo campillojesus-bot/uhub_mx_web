@@ -417,6 +417,7 @@ label {
   font-weight: 800;
   display: block;
 }
+.phone-row select,
 input:not([type="checkbox"]),
 textarea {
   font-size: 1rem;
@@ -1462,4 +1463,90 @@ dialog[open] {
 }
 .lead {
   text-wrap: pretty;
+}
+
+.plan-example {
+  margin: 22px 0 0;
+  padding: 20px 24px;
+  border-radius: 18px;
+  background: #fffaf8;
+  box-shadow: 0 6px 20px #42041136;
+}
+.plan-example figcaption,
+.voices figcaption {
+  position: static;
+  color: var(--deep);
+  font-weight: 800;
+  line-height: 1.45;
+}
+.plan-example figcaption {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .78rem;
+}
+.plan-example p {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--text);
+  margin-top: 8px;
+  max-width: none;
+}
+.plan-example b {
+  color: var(--ink);
+  font-weight: 850;
+}
+.voices {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(36px, 4vw, 60px);
+  display: grid;
+  gap: 26px;
+}
+.voices h2 {
+  font-size: clamp(1.85rem, 3vw, 2.55rem);
+}
+.voices figure {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 16px;
+}
+.voices blockquote {
+  margin: 0;
+  font-size: clamp(1.2rem, 1.7vw, 1.45rem);
+  line-height: 1.45;
+  font-weight: 650;
+  text-wrap: pretty;
+}
+.voices figcaption {
+  font-size: .94rem;
+}
+.phone-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 38%) 1fr;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.phone-row select,
+.phone-row input {
+  font-family: inherit;
+  min-width: 0;
+}
+.phone-row select {
+  padding-inline: 7px;
+}
+.phone-row select:focus-visible {
+  outline: 3px solid #0679af;
+  outline-offset: 3px;
+}
+@media (min-width: 780px) {
+  .voices {
+    grid-template-columns: .88fr 1.12fr;
+    gap: 7%;
+    align-items: center;
+  }
+}
+@media (max-width: 390px) {
+  .phone-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
 }

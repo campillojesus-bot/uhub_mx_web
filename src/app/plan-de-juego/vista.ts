@@ -1,8 +1,23 @@
+export const social = `<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="uHüb">
+<meta property="og:title" content="Que tu proyecto llegue vivo a marzo">
+<meta property="og:description" content="Plan de Juego 2027. Gratis, en vivo. Empieza el miércoles 13 de enero.">
+<meta property="og:url" content="https://uhub.mx/plan-de-juego">
+<meta property="og:image" content="https://uhub.mx/pdj27/plan-2027.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rodrigo Campillo, Plan de Juego 2027 de uHüb. Que tu proyecto llegue vivo a marzo.">`;
+
+export const robots = '<meta name="robots" content="noindex,nofollow">';
 export const html = `<!doctype html>
 <html lang="es-MX">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">${robots}
+${social}
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="Taller gratuito de uHub con Rodrigo Campillo. Del 13 al 20 de enero, descubre qué te mueve, a quién pedir apoyo y qué hábito de diez minutos puedes empezar.">
 <title>Plan de Juego 2027 · uHüb</title>
 <link rel="icon" href="/pdj27/favicon.svg"><link rel="preload" href="/pdj27/mulish.woff2" as="font" crossorigin><link rel="stylesheet" href="/pdj27/style.css">
@@ -31,8 +46,8 @@ export const html = `<!doctype html>
 <div class="pitch">
 <div class="eyebrow"><i></i> Plan de Juego 2027 <span> / </span> Taller en vivo</div>
 <h1>Que tu proyecto<br>llegue <em>vivo a <span>marzo<svg viewBox="0 0 190 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11Q80 -2 186 5Q151 5 107 10" /></svg></span>.</em></h1>
-<p class="lead">Trae un proyecto que quieras empezar o retomar, propio o de tu trabajo. En una hora eliges tu primer paso. Durante la semana te acompañamos a darlo. No necesitas tener un negocio.</p>
-<div class="meta"><div><svg><use href="#cal"/></svg>13 al 20 de enero</div><div><svg><use href="#clock"/></svg><span>7 pm Chihuahua capital · 6 pm Ciudad Juárez</span></div></div>
+<p class="lead">Las ganas de enero se acaban. En una semana armas un plan para seguir cuando eso pase: para qué lo haces, tu primer paso con fecha, con quién cuentas y un hábito de 10 minutos. No necesitas tener un negocio.</p>
+<div class="meta"><div><svg><use href="#cal"/></svg><span>Empieza el miércoles 13 de enero</span></div><div><svg><use href="#clock"/></svg><span>7 pm Chihuahua capital · 6 pm Ciudad Juárez</span></div></div>
 <div class="cta"><a href="#registro" class="btn">Apartar mi lugar gratis</a></div>
 <p class="fine">Zoom y WhatsApp · Menos de 2 horas en total</p>
 </div>
@@ -50,27 +65,34 @@ export const html = `<!doctype html>
     <div class="promise">
       <div class="eyebrow">¿Qué te vas a llevar?</div>
       <h2 id="beneficios">De “este año sí” <span>a “ya empecé”.</span></h2>
-      <p>En una semana podrás decir qué probaste, qué aprendiste y cuál será tu siguiente paso.</p>
+      <p>Te llevas tu plan en una tarjeta y la hoja del Motor completa.</p>
+      <figure class="plan-example">
+        <figcaption>Ejemplo</figcaption>
+        <p><b>Quiero</b> vender pan por encargo <b>para</b> tener un ingreso extra.</p>
+        <p><b>Mi primer paso es</b> ofrecer una muestra a tres vecinos <b>el día</b> 16 de enero.</p>
+        <p><b>Cuento con</b> mi hermana para calcular costos.</p>
+        <p><b>Mi hábito es</b> anotar mis gastos diez minutos después de cenar.</p>
+      </figure>
     </div>
     <ul class="gains" role="list">
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="m22 10-4 8-8 4 4-8 8-4Zm-8 4 4 4"/></svg>
-        <div><h3>Claridad</h3>
+        <div><h3>Sabrás para qué lo haces</h3>
         <p>Descubrirás por qué te importa este proyecto, más allá de la motivación de enero.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="23" rx="4"/><path d="M10 3v6m12-6v6M4 13h24M11 21l3 3 7-7"/></svg>
-        <div><h3>Dirección</h3>
+        <div><h3>Tendrás tu primer paso, con fecha</h3>
         <p>Elegirás tu primer paso y le pondrás fecha: hablar con un posible cliente, por ejemplo, o proponer una mejora en tu trabajo.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11.5"/><path d="M13 2.5h6M16 3v3m8 3 2.5-2.5M16 11v7l5 3"/></svg>
-        <div><h3>Constancia</h3>
+        <div><h3>Habrás probado un hábito de 10 minutos</h3>
         <p>Probarás un hábito de diez minutos que puedas repetir incluso en una semana complicada.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20H7l-4 4V8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v2M8 10h9m-9 4h4"/><path d="M16 14h10a3 3 0 0 1 3 3v12l-5-4h-8a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3Zm2 5.5h6"/></svg>
-        <div><h3>Apoyo</h3>
+        <div><h3>Sabrás a quién pedirle ayuda</h3>
         <p>Identificarás con quién puedes contar y cómo pedirle la ayuda que necesitas.</p></div>
       </li>
     </ul>
@@ -81,7 +103,7 @@ export const html = `<!doctype html>
   </div>
 </section>
 <section class="wrap week" aria-labelledby="semana-taller">
-  <h2 id="semana-taller">Lo que pasa después del taller también importa.</h2>
+  <h2 id="semana-taller">Así va la semana</h2>
   <ol class="stops" role="list">
     <li>
       <h3>13 de enero</h3>
@@ -99,6 +121,13 @@ export const html = `<!doctype html>
       <p>Volvemos a vernos para revisar qué funcionó, qué se atoró y qué necesitas ajustar para seguir.</p>
     </li>
   </ol>
+</section>
+<section class="wrap voices" aria-labelledby="voces">
+  <h2 id="voces">Lo que dicen quienes ya lo vivieron</h2>
+  <figure>
+    <figcaption>Mary Torres · V&amp;T Distribuidores · Miembro de Emprende Diario</figcaption>
+    <blockquote>«Cuando empecé a involucrarme más en la membresía y ser constante, volví a sentirme acompañada y orientada.»</blockquote>
+  </figure>
 </section>
 <div class="closing">
   <div class="wrap answers">
@@ -119,8 +148,14 @@ export const html = `<!doctype html>
       <details><summary>¿Puedo participar si tengo un empleo?</summary>
         <p>Sí. Puedes trabajar en algo propio o en una iniciativa dentro de tu trabajo, como mejorar la forma en que tu equipo atiende a los clientes.</p>
       </details>
+      <details><summary>¿Tengo que hablar o prender la cámara?</summary>
+        <p>No. Compartes solo si quieres.</p>
+      </details>
+      <details><summary>¿Y si traigo varias ideas?</summary>
+        <p>Trae las que tengas. Escoges una para trabajar esta semana.</p>
+      </details>
       <details><summary>¿Cuánto tiempo necesito dedicar?</summary>
-        <p>Una hora y 50 minutos en total, del 13 al 20 de enero. Las dos sesiones por Zoom empiezan a las 7 pm en Chihuahua capital y a las 6 pm en Ciudad Juárez. Las dos actividades de diez minutos también te llegan por correo.</p>
+        <p>Una hora y 50 minutos en total, del 13 al 20 de enero. Las dos sesiones por Zoom empiezan a las 7 pm en Chihuahua capital y a las 6 pm en Ciudad Juárez. Las dos actividades de diez minutos te llegan por el grupo de WhatsApp.</p>
       </details>
       <details><summary>¿Es realmente gratis? ¿Tengo que contratar algo después?</summary>
         <p>Sí, participar es gratis. Te presentaremos Ritmo, la membresía de Emprende Diario, pero no tienes que contratarla ni comprar nada.</p>
@@ -137,7 +172,23 @@ export const html = `<!doctype html>
 <div class="hint sim"><strong>Estás en el ensayo.</strong> Usa datos ficticios. No hay inscripciones ni correos reales. <button class="link" id="fill">Llenar con un ejemplo</button></div>
 <form id="signup" autocomplete="off" method="post">
 <label>Nombre<input id="first" name="first_name" required maxlength="70" pattern=".*\\S.*" placeholder="Tu nombre"></label>
-<label>WhatsApp con clave de país<input type="tel" id="phone" required maxlength="26" placeholder="+52 614 000 0000" inputmode="tel"></label>
+<div>
+  <label for="phone">WhatsApp</label>
+  <div class="phone-row">
+    <select id="country" aria-label="País o clave internacional">
+      <option value="+52">México +52</option>
+      <option value="+1">EE. UU. / Canadá +1</option>
+      <option value="+57">Colombia +57</option>
+      <option value="+34">España +34</option>
+      <option value="+54">Argentina +54</option>
+      <option value="+56">Chile +56</option>
+      <option value="+51">Perú +51</option>
+      <option value="other">Otro país</option>
+    </select>
+    <input type="tel" id="phone" required inputmode="numeric" autocomplete="tel-national" placeholder="6140000000" aria-describedby="phone-note">
+  </div>
+  <small id="phone-note">Escribe los 10 dígitos de tu número.</small>
+</div>
 <label>Correo electrónico<input type="email" id="mail" name="email_address" required maxlength="180" placeholder="nombre@ejemplo.com"></label>
 <label class="trap" aria-hidden="true">Deja este espacio vacío<input tabindex="-1" autocomplete="off" id="web"></label><input id="source" type="hidden" name="origen_pdj27">
 <label class="tick"><input type="checkbox" id="privacy" required><span>Acepto el uso de mis datos para participar en el evento y recibir su seguimiento hasta marzo. <a href="https://uhub.mx/aviso-de-privacidad" target="_blank" rel="noopener">Aviso de privacidad</a>.</span></label>

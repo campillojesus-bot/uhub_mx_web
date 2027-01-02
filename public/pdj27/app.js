@@ -194,25 +194,45 @@ $("navmotor").hidden = !active();
 $("send").disabled = false;
 $("fill").onclick = () => {
   $("first").value = "Sofía";
-  $("phone").value = "+52 000 000 0000";
+  $("country").value = "+52";
+  phoneFormat();
+  $("phone").value = "0000000000";
   $("mail").value = "sofia@example.com";
   $("phone").setCustomValidity("");
   $("privacy").focus();
 };
-$("phone").oninput = (e) => e.target.setCustomValidity("");
+function phoneFormat(code = $("country").value) {
+  const other = code === "other";
+  const mx = code === "+52";
+  $("phone").setCustomValidity("");
+  $("phone").placeholder = other ? "+50612345678" : mx ? "6140000000" : "Número local";
+  $("phone").inputMode = other ? "tel" : "numeric";
+  $("phone").autocomplete = other ? "tel" : "tel-national";
+  $("phone-note").textContent = mx
+    ? "Escribe los 10 dígitos de tu número."
+    : other ? "Incluye el signo + y la clave de país." : "Escribe tu número sin la clave de país.";
+}
+$("country").onchange = () => phoneFormat();
+$("signup").onreset = () => phoneFormat("+52");
+$("phone").oninput = () => {
+  const field = $("phone");
+  field.setCustomValidity("");
+  if ($("country").value === "+52") {
+    field.value = field.value.replace(/[ ()-]/g, "").replace(/^\+52/, "");
+  }
+};
 $("signup").onsubmit = async (e) => {
   e.preventDefault();
   if ($("send").disabled || $("web").value) return;
-  let tel = $("phone").value.trim(),
-    digits = tel.replace(/\D/g, "");
-  if (
-    !/^\+?[0-9() -]+$/.test(tel) ||
-    digits.length < 10 ||
-    digits.length > 15
-  ) {
-    $("phone").setCustomValidity(
-      "Escribe tu WhatsApp con la clave del país, por ejemplo +52 y diez dígitos.",
-    );
+  const code = $("country").value;
+  const local = $("phone").value.replace(/[ ()-]/g, "");
+  const tel = code === "other" ? local : code + local;
+  if (!/^\+[1-9]\d{9,14}$/.test(tel) ||
+      (code === "+52" && !/^\d{10}$/.test(local)) ||
+      (code === "other" && tel.startsWith("+52") && tel.length !== 13)) {
+    $("phone").setCustomValidity(code === "+52"
+      ? "Escribe exactamente 10 dígitos después de +52."
+      : "Revisa la clave de país y el número de WhatsApp.");
     $("phone").reportValidity();
     return;
   }

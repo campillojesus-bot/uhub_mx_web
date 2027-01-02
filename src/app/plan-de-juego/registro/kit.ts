@@ -34,7 +34,7 @@ export function validar(data: unknown): Registro | null {
     return null;
   const nombre = obj.first_name.trim(),
     email = obj.email_address.trim().toLowerCase(),
-    whatsapp = obj.whatsapp.trim();
+    whatsapp = obj.whatsapp.trim().replace(/[ ()-]/g, "");
   const origen = obj.origen_pdj27 ?? "directo";
   if (
     !nombre ||
@@ -42,8 +42,8 @@ export function validar(data: unknown): Registro | null {
     /[\r\n<>]/.test(nombre) ||
     email.length > 180 ||
     !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ||
-    !/^\+?[0-9() -]{10,26}$/.test(whatsapp) ||
-    !/^\d{10,15}$/.test(whatsapp.replace(/\D/g, "")) ||
+    !/^\+[1-9]\d{9,14}$/.test(whatsapp) ||
+    (whatsapp.startsWith("+52") && whatsapp.length !== 13) ||
     typeof origen !== "string" ||
     !/^[-a-zA-Z0-9_]{1,64}$/.test(origen)
   )
