@@ -46,7 +46,8 @@ ${social}
 <div class="pitch">
 <div class="eyebrow"><i></i> Plan de Juego 2027 <span> / </span> Taller en vivo</div>
 <h1>Que tu proyecto<br>llegue <em>vivo a <span>marzo<svg viewBox="0 0 190 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11Q80 -2 186 5Q151 5 107 10" /></svg></span>.</em></h1>
-<p class="lead">Las ganas de enero se acaban. En una semana armas un plan para seguir cuando eso pase: para qué lo haces, tu primer paso con fecha, con quién cuentas y un hábito de 10 minutos. No necesitas tener un negocio.</p>
+<p class="lead">Empezar en enero es fácil. Lo difícil es seguir en marzo. Arma un plan para no tirar la toalla: para qué lo haces, con quién cuentas y qué hábito te sostiene cuando se acaban las ganas.</p>
+<p class="fine">Para quien empieza, retoma o ya va en camino. No necesitas tener un negocio.</p>
 <div class="meta"><div><svg><use href="#cal"/></svg><span>Empieza el miércoles 13 de enero</span></div><div><svg><use href="#clock"/></svg><span>7 pm Chihuahua capital · 6 pm Ciudad Juárez</span></div></div>
 <div class="cta"><a href="#registro" class="btn">Apartar mi lugar gratis</a></div>
 <p class="fine">Zoom y WhatsApp · Menos de 2 horas en total</p>
@@ -54,17 +55,18 @@ ${social}
 <figure class="portrait"><img src="/pdj27/rodrigo.webp" width="800" height="800" alt="Rodrigo Campillo en uHüb" fetchpriority="high"><figcaption><strong>Rodrigo Campillo</strong><span>Fundador de uHüb y mentor</span></figcaption></figure>
 </div>
 <section class="wrap january" aria-labelledby="eneros">
-  <h2 id="eneros">¿Cuántos eneros llevas queriendo empezar?</h2>
+  <h2 id="eneros">¿Cuántos proyectos empezaste en enero y soltaste en marzo?</h2>
   <div>
-    <p>Quizá tienes una idea que llevas meses posponiendo. Un proyecto que empezaste y dejaste a medias. O algo que quieres impulsar dentro de tu trabajo.</p>
-    <p>Sabes lo que quieres hacer. <strong>Lo difícil es sostenerlo</strong> cuando la vida vuelve a llenarse de pendientes.</p>
+    <p>No te faltaron ganas. Llegaron los pendientes, se cayó una semana, luego otra, y ya no volviste.</p>
+    <p><strong>Esta vez prepárate para ese momento antes de que llegue.</strong></p>
   </div>
 </section>
 <section class="band" aria-labelledby="beneficios">
   <div class="wrap takeaways">
     <div class="promise">
       <div class="eyebrow">¿Qué te vas a llevar?</div>
-      <h2 id="beneficios">De “este año sí” <span>a “ya empecé”.</span></h2>
+      <h2 id="beneficios">De «este año sí» <span>a «aquí sigo».</span></h2>
+      <p><strong>Un plan para los días en que no traigas ganas.</strong></p>
       <p>Te llevas tu plan en una tarjeta y la hoja del Motor completa.</p>
       <figure class="plan-example">
         <figcaption>Ejemplo</figcaption>
@@ -77,23 +79,23 @@ ${social}
     <ul class="gains" role="list">
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="m22 10-4 8-8 4 4-8 8-4Zm-8 4 4 4"/></svg>
-        <div><h3>Sabrás para qué lo haces</h3>
-        <p>Descubrirás por qué te importa este proyecto, más allá de la motivación de enero.</p></div>
+        <div><h3>Para qué lo haces</h3>
+        <p>Lo que te va a recordar por qué seguir cuando se complique.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="23" rx="4"/><path d="M10 3v6m12-6v6M4 13h24M11 21l3 3 7-7"/></svg>
-        <div><h3>Tendrás tu primer paso, con fecha</h3>
-        <p>Elegirás tu primer paso y le pondrás fecha: hablar con un posible cliente, por ejemplo, o proponer una mejora en tu trabajo.</p></div>
+        <div><h3>Qué sigue</h3>
+        <p>Un paso concreto, con día. Cuando te salgas del camino, sabrás por dónde volver.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11.5"/><path d="M13 2.5h6M16 3v3m8 3 2.5-2.5M16 11v7l5 3"/></svg>
-        <div><h3>Habrás probado un hábito de 10 minutos</h3>
-        <p>Probarás un hábito de diez minutos que puedas repetir incluso en una semana complicada.</p></div>
+        <div><h3>Un hábito que aguanta</h3>
+        <p>Diez minutos que puedes repetir hasta en una mala semana.</p></div>
       </li>
       <li>
         <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20H7l-4 4V8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v2M8 10h9m-9 4h4"/><path d="M16 14h10a3 3 0 0 1 3 3v12l-5-4h-8a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3Zm2 5.5h6"/></svg>
-        <div><h3>Sabrás a quién pedirle ayuda</h3>
-        <p>Identificarás con quién puedes contar y cómo pedirle la ayuda que necesitas.</p></div>
+        <div><h3>Con quién cuentas</h3>
+        <p>Una persona a quien buscar antes de soltarlo.</p></div>
       </li>
     </ul>
     <div class="next-step">
@@ -108,7 +110,7 @@ ${social}
     <li>
       <h3>13 de enero</h3>
       <span>Zoom · 60 minutos</span>
-      <p>Traes tu proyecto. Juntos construimos tu plan y eliges por dónde empezar.</p>
+      <p>Traes tu proyecto, nuevo o en marcha. Armas tu plan para sostenerlo.</p>
     </li>
     <li>
       <h3>15 y 18 de enero</h3>
@@ -133,7 +135,7 @@ ${social}
   <div class="wrap answers">
     <aside class="guide" aria-label="Quién te acompaña">
       <div class="eyebrow">Quién te acompaña</div>
-      <p>Soy <strong>Rodrigo Campillo</strong>, fundador de uHüb. Desde 2015 he acompañado a personas que quieren iniciar, retomar o transformar sus proyectos.</p>
+      <p>Soy <strong>Rodrigo Campillo</strong>, fundador de uHüb. Desde 2015 he acompañado a personas que quieren empezar, volver y seguir con sus proyectos.</p>
       <p>He aprendido que muchas veces lo que nos falta no es otra idea, sino una forma de seguir adelante cuando se acaban las ganas.</p>
       <strong class="motto">Nos vemos el 13.</strong>
     </aside>
@@ -141,6 +143,9 @@ ${social}
       <h2 id="preguntas">Preguntas frecuentes</h2>
       <details><summary>¿Necesito tener un negocio?</summary>
         <p>No. Basta con traer una idea o un proyecto que quieras empezar o retomar.</p>
+      </details>
+      <details><summary>¿Y si ya tengo un proyecto andando?</summary>
+        <p>También es para ti. Trabajas en lo que hace que se te caiga y en cómo sostenerlo este año.</p>
       </details>
       <details><summary>¿Y si ya lo intenté y no funcionó?</summary>
         <p>Puedes traer ese mismo proyecto. Revisaremos dónde te atoraste para elegir un paso distinto que puedas probar esta semana.</p>
