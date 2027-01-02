@@ -38,11 +38,36 @@ export const html = `<!doctype html>
 </div>
 <figure class="portrait"><img src="/pdj27/rodrigo.webp" width="800" height="800" alt="Rodrigo Campillo en uHüb" fetchpriority="high"><figcaption><strong>Rodrigo Campillo</strong><span>Fundador de uHüb y mentor</span></figcaption></figure>
 </div>
-<div class="band"><div class="wrap plan">
-<div><div class="eyebrow">Plan de Juego 2027</div><h2>Así se verá tu plan</h2><p>Al completar tu plan, podrás participar en la mesa de trabajo del 27 de enero.</p></div>
-<div class="sample" aria-label="Ejemplo de plan en blanco">
-<p>Quiero <i>___</i> para <i>___</i></p><p>Mi primer paso es <i>___</i> el día <i>___</i></p><p>Cuento con <i>___</i></p><p>Mi hábito es <i>___</i></p></div>
-</div></div>
+<section class="band" aria-labelledby="beneficios">
+  <div class="wrap takeaways">
+    <div class="promise">
+      <div class="eyebrow">¿Qué te vas a llevar?</div>
+      <h2 id="beneficios">De “este año sí” <span>a “ya empecé”.</span></h2>
+      <p>El 13 de enero traes una idea. El 20 volvemos a vernos para revisar qué probaste, qué se atoró y cómo seguir.</p>
+    </div>
+    <ul class="gains" role="list">
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="23" rx="4"/><path d="M10 3v6m12-6v6M4 13h24M11 21l3 3 7-7"/></svg>
+        <div><h3>Un primer paso con fecha</h3>
+        <p>Elige algo que puedas hacer esta semana, como hablar con un posible cliente o proponer una mejora en tu trabajo.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20H7l-4 4V8a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v2M8 10h9m-9 4h4"/><path d="M16 14h10a3 3 0 0 1 3 3v12l-5-4h-8a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3Zm2 5.5h6"/></svg>
+        <div><h3>Una forma de pedir apoyo</h3>
+        <p>Identifica a quién acudir y prepara una pregunta concreta para destrabar tu proyecto.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11.5"/><path d="M13 2.5h6M16 3v3m8 3 2.5-2.5M16 11v7l5 3"/></svg>
+        <div><h3>Un hábito de 10 minutos</h3>
+        <p>Prueba una acción que puedas repetir incluso cuando se te pasen las ganas de enero.</p></div>
+      </li>
+    </ul>
+    <div class="next-step">
+      <a href="#registro" class="btn">Apartar mi lugar gratis</a>
+      <p>Al completar tu plan, podrás participar en la mesa de trabajo del 27 de enero.</p>
+    </div>
+  </div>
+</section>
 </section>
 <section id="registro" class="screen wrap narrow" hidden>
 <div class="eyebrow">Plan de Juego 2027 · Gratis</div><h2>Aparta tu lugar</h2>
